@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Abd Elmonim Arid, stagiaire en développement digital, option Web Full Stack à l'ESTA NTIC Safi.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Abd Elmonim Arid — Développeur Web Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress-bar" id="progressBar"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#top" aria-label="Accueil">AA<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">À propos</a>
+        <a href="#skills">Compétences</a>
+        <a href="#projects">Projets</a>
+        <a href="#education">Formation</a>
+        <a class="nav-contact" href="#contact">Me contacter <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container">
+      <div class="hero-copy reveal">
+        <div class="availability"><span class="pulse"></span> À la recherche d'opportunités et de stages</div>
+        <p class="eyebrow">BONJOUR, JE SUIS</p>
+        <h1>Abd Elmonim<br><span>Arid.</span></h1>
+        <h2>Stagiaire en développement <span class="accent">Web Full Stack</span></h2>
+        <p class="hero-text">Je conçois des expériences web modernes et fonctionnelles. J’aime transformer des idées en applications utiles, accessibles et bien structurées.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Découvrir mes projets <span>↗</span></a>
+          <a class="btn btn-outline" href="#contact">Me contacter</a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/abdo-dev201" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <span class="social-dot"></span>
+          <a href="#contact">Contact</a>
+          <span class="social-dot"></span>
+          <span>Safi, Maroc</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-glow"></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>developer.js</span><span class="window-more">•••</span></div>
+          <div class="code-content">
+            <p><span class="code-muted">01</span> <span class="purple">const</span> developer = {</p>
+            <p><span class="code-muted">02</span> &nbsp; name: <span class="green">'Abd Elmonim Arid'</span>,</p>
+            <p><span class="code-muted">03</span> &nbsp; role: <span class="green">'Web Developer'</span>,</p>
+            <p><span class="code-muted">04</span> &nbsp; focus: [</p>
+            <p><span class="code-muted">05</span> &nbsp;&nbsp; <span class="orange">'Frontend'</span>,</p>
+            <p><span class="code-muted">06</span> &nbsp;&nbsp; <span class="orange">'Backend'</span>,</p>
+            <p><span class="code-muted">07</span> &nbsp;&nbsp; <span class="orange">'Databases'</span></p>
+            <p><span class="code-muted">08</span> &nbsp; ],</p>
+            <p><span class="code-muted">09</span> &nbsp; learning: <span class="blue">true</span></p>
+            <p><span class="code-muted">10</span> };</p>
+            <p class="code-cursor"><span class="code-muted">11</span> <span class="purple">console</span>.log(developer);<b></b></p>
+          </div>
+          <div class="window-footer"><span><i></i> Toujours en apprentissage</span><span>UTF-8</span></div>
+        </div>
+        <div class="floating-tag tag-html"><b>HTML</b><span>Structure</span></div>
+        <div class="floating-tag tag-js"><b>JS</b><span>Interaction</span></div>
+        <div class="floating-tag tag-db"><b>SQL</b><span>Données</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Défiler pour découvrir</a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 — À PROPOS</p>
+          <h2>Curieux de nature,<br><span class="gradient-text">créateur par passion.</span></h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="lead">Je suis <strong>Abd Elmonim Arid</strong>, stagiaire en deuxième année à l'ESTA NTIC de Safi, en Développement Digital — option Web Full Stack.</p>
+          <p>Je développe mes compétences en création d'interfaces web, programmation et gestion de bases de données. À travers mes projets, je cherche à apprendre en pratiquant et à construire des solutions simples qui répondent à de vrais besoins.</p>
+          <div class="about-facts">
+            <div><span class="fact-number">02</span><span class="fact-label">Année de formation</span></div>
+            <div><span class="fact-number">03</span><span class="fact-label">Projets réalisés</span></div>
+            <div><span class="fact-number">∞</span><span class="fact-label">Envie d'apprendre</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section container" id="skills">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">02 — COMPÉTENCES</p>
+        <h2>Mes outils <span class="gradient-text">au quotidien.</span></h2>
+        <p>Les technologies que j'utilise et que je continue à approfondir.</p>
+      </div>
+      <div class="skill-groups">
+        <article class="skill-card reveal">
+          <div class="skill-icon">⌘</div><h3>Frontend</h3><p>Création d'interfaces et d'expériences utilisateur.</p>
+          <div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>React</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">&lt;/&gt;</div><h3>Backend</h3><p>Logique applicative et traitement des données.</p>
+          <div class="chips"><span>PHP</span><span>Python · bases</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <div class="skill-icon">▤</div><h3>Bases de données</h3><p>Organisation, stockage et manipulation des données.</p>
+          <div class="chips"><span>SQL</span><span>NoSQL</span><span>MySQL</span><span>MongoDB · notions</span></div>
+        </article>
+      </div>
+      <p class="skills-note">Je suis en formation : cette liste reflète mes connaissances actuelles et les technologies que je pratique progressivement.</p>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 — PROJETS</p>
+          <h2>Quelques réalisations <span class="gradient-text">personnelles.</span></h2>
+          <p>Des projets réalisés dans le cadre de mon apprentissage et de ma pratique.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-art shop-art">
+              <div class="art-top"><span>SHOP / 01</span><span>✳</span></div>
+              <div class="shop-visual"><div class="shop-bag">B.</div><div class="shop-lines"><i></i><i></i><i></i></div></div>
+              <div class="art-caption">ONLINE BOUTIQUE</div>
+            </div>
+            <div class="project-info"><div class="project-meta"><span>01 / E-COMMERCE</span><span class="status">Projet réalisé</span></div>
+              <h3>Boutique en ligne</h3><p>Un site web de boutique pour présenter des produits et proposer une expérience de navigation et d'achat en ligne.</p>
+              <div class="project-tags"><span>Site web</span><span>E-commerce</span><span>Interface</span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art event-art">
+              <div class="art-top"><span>EVENTS / 02</span><span>✳</span></div>
+              <div class="calendar-visual"><div class="calendar-head">ÉVÉNEMENTS <b>2026</b></div><div class="calendar-body"><b>01</b><b>02</b><b>03</b><b>04</b><b>05</b><b>06</b><b>07</b><b>08</b><b>09</b></div><div class="calendar-line"></div></div>
+              <div class="art-caption">EVENT MANAGEMENT</div>
+            </div>
+            <div class="project-info"><div class="project-meta"><span>02 / GESTION</span><span class="status">Projet réalisé</span></div>
+              <h3>Gestion des événements</h3><p>Une application web destinée à organiser, suivre et gérer des événements depuis une interface centralisée.</p>
+              <div class="project-tags"><span>Application web</span><span>Gestion</span><span>Événements</span></div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art health-art">
+              <div class="art-top"><span>SA7TEK / 03</span><span>✳</span></div>
+              <div class="health-visual"><div class="health-cross">+</div><div class="health-card"><span>SA7TEK</span><b>Votre santé,<br>mieux organisée.</b><i></i><i></i></div></div>
+              <div class="art-caption">HEALTHCARE PLATFORM</div>
+            </div>
+            <div class="project-info"><div class="project-meta"><span>03 / SANTÉ</span><span class="status">Projet réalisé</span></div>
+              <h3>Sa7TEK</h3><p>Un projet de gestion du parcours de santé, avec des fonctionnalités liées aux visites chez les médecins et à la gestion des pharmacies.</p>
+              <div class="project-tags"><span>Santé</span><span>Gestion</span><span>Application web</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="project-disclaimer">Les descriptions pourront être enrichies avec les fonctionnalités exactes, les technologies utilisées et les liens vers les démonstrations de chaque projet.</p>
+      </div>
+    </section>
+
+    <section class="education section container" id="education">
+      <div class="education-panel reveal">
+        <div>
+          <p class="eyebrow">04 — FORMATION</p>
+          <h2>Apprendre aujourd'hui,<br><span class="gradient-text">construire demain.</span></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-dot"></span><div class="timeline-date">EN COURS · 2ÈME ANNÉE</div><h3>Développement Digital</h3><p>Option Web Full Stack</p><strong>ESTA NTIC — Safi, Maroc</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">05 — CONTACT</p>
+        <h2>Un projet en tête ?<br><span class="gradient-text">Parlons-en.</span></h2>
+        <p>Je suis ouvert aux échanges, aux collaborations et aux opportunités de stage.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://github.com/abdo-dev201" target="_blank" rel="noopener noreferrer">Voir mon GitHub <span>↗</span></a>
+          <a class="btn btn-outline" href="mailto:VOTRE.EMAIL@EXEMPLE.COM" id="emailLink">M'envoyer un e-mail</a>
+        </div>
+        <div class="contact-socials"><a href="https://github.com/abdo-dev201" target="_blank" rel="noopener noreferrer">github.com/abdo-dev201 ↗</a><span>·</span><span>Safi, Maroc</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#top">AA<span>.</span></a><p>Conçu et développé par Abd Elmonim Arid.</p><a href="#top">Retour en haut ↑</a><span class="copyright">© <span id="year"></span></span></div>
+  </footer>
+</body>
+</html>
